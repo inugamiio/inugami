@@ -36,7 +36,7 @@
     "inugami-svg-assets":"^0.0.6"
   },
   "devDependencies": {
-    "@angular/build": "^21.0.4",
+    "@angular/build": "^22.3.1",
     "@angular/cli": "^21.0.4",
     "@angular/compiler-cli": "^21.2.7",
     "jsdom": "^27.1.0",
